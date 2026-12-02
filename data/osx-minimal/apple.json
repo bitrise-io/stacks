@@ -21,7 +21,7 @@
           "name": "Metal Toolchain",
           "category": "apple",
           "version": "",
-          "raw_output": "Asset Path: /System/Library/AssetsV2/com_apple_MobileAsset_MetalToolchain/e5b5544bf11850c8bd817f7702339b202c00661b.asset/AssetData\nBuild Version: 27B47\nStatus: installed\nToolchain Identifier: com.apple.dt.toolchain.Metal.32023.922.4\nToolchain Search Path: /private/var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.q1P3id",
+          "raw_output": "Asset Path: /System/Library/AssetsV2/com_apple_MobileAsset_MetalToolchain/e5b5544bf11850c8bd817f7702339b202c00661b.asset/AssetData\nBuild Version: 27B47\nStatus: installed\nToolchain Identifier: com.apple.dt.toolchain.Metal.32023.922.4\nToolchain Search Path: /private/var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.S6X4Hf",
           "executed_command": "xcodebuild -showComponent MetalToolchain"
         },
         {
