@@ -10,7 +10,7 @@ type: basic_page
 
 - Git upgrade: `2.53.0` -> `2.56.1`
 - Homebrew `libunistring` upgrade: `1.4.2` -> `1.5`
-- Homebrew `pcre2` upgrade: `10.47` -> `10.49`
+- Homebrew `pcre2` upgrade: `10.47_1` -> `10.49`
 
 ### Stack update `v2026-10-23` (released 2026-10-26)
 
