@@ -29,7 +29,7 @@ defaults:
 jobs:
   # Build job
   build:
-    runs-on: ubuntu-latest
+    runs-on: image:linux-docker-bitvirt
     timeout-minutes: 10
     steps:
       - name: Setup Hugo
@@ -67,7 +67,7 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
+    runs-on: image:linux-docker-bitvirt
     needs: build
     timeout-minutes: 10 
     steps:

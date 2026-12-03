@@ -1,0 +1,55 @@
+name: Build Hugo site
+
+on:
+  # Runs on pushes targeting the default branch
+  push:
+    branches: ["*"]
+
+  # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
+
+# Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
+permissions:
+  contents: read
+
+
+# Default to bash
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  # Build job
+  build:
+    runs-on: image:linux-docker-bitvirt
+    timeout-minutes: 10
+    steps:
+      - name: Setup Hugo
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: '0.147.5'
+          extended: true
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          # Build the branch tip instead of the triggering commit (github.sha).
+          # Otherwise a delayed run for an older commit can deploy over a newer one.
+          ref: ${{ github.ref }}
+          submodules: recursive # Checkout theme submodule
+          fetch-depth: 0 # Fetch full history for correct modification dates
+      - name: Setup Pages
+        id: pages
+        uses: actions/configure-pages@v4
+      - name: Build with Hugo
+        env:
+          # For maximum backward compatibility with Hugo modules
+          HUGO_ENVIRONMENT: production
+          HUGO_ENV: production
+        run: |
+          hugo \
+            --minify \
+            --baseURL "${{ steps.pages.outputs.base_url }}/"
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./public
