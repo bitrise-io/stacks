@@ -12,6 +12,28 @@ Please note:
 
 ## Updates
 
+### Stack update `v2026-12-01` (released 2026-12-02)
+
+- [Xcode 27.2](https://developer.apple.com/documentation/xcode-release-notes/xcode-27_2-release-notes) (build `27B52`)
+- macOS update `27.2 (26B123)` -> `27.2.1 (26B131)`
+- Git upgrade: `2.56.0` -> `2.56.1`
+- GitHub CLI upgrade: `2.103.3` -> `2.106.0`
+- yq upgrade: `4.54.1` -> `4.54.3`
+- AWS CLI upgrade: `2.38.6` -> `2.43.0`
+- Google Cloud CLI upgrade: `590.0.1` -> `594.0.1`
+- Mercurial upgrade: `7.2.4` -> `7.2.5`
+- 1Password CLI upgrade: `2.41.1` -> `2.42.0`
+- CMake upgrade: `4.4.4` -> `4.5.1`
+- OpenVPN upgrade: `2.7.8` -> `2.7.9`
+- ripgrep upgrade: `15.2.0` -> `16.0.0`
+- Fastlane upgrade: `2.241.2` -> `2.242.0`
+- pipx upgrade: `1.18.4` -> `1.19.2`
+- uv upgrade: `0.13.6` -> `0.13.10`
+- Java upgrades: OpenJDK 11, 17, 21, 25 patch updates
+- Preinstalled `Python 3.13` removed, replaced by `Python 3.14`
+- `gnu-tar` is now preinstalled
+- Homebrew package upgrades
+
 ### Stack update `v2026-10-27` (released 2026-10-28)
 
 - macOS update `27.2 beta 2 (26B5091g)` -> `27.2 (26B123)`

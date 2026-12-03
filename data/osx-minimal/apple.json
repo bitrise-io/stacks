@@ -7,21 +7,21 @@
           "name": "Xcode version",
           "category": "apple",
           "version": "",
-          "raw_output": "Xcode 27.2\nBuild version 27B48",
+          "raw_output": "Xcode 27.2\nBuild version 27B52",
           "executed_command": "xcodebuild -version"
         },
         {
           "name": "CoreSimulator.framework",
           "category": "apple",
-          "version": "1174.20",
-          "raw_output": "1174.20",
+          "version": "1174.21",
+          "raw_output": "1174.21",
           "executed_command": "/usr/libexec/PlistBuddy -c \"print 'CFBundleVersion'\" /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Resources/Info.plist"
         },
         {
           "name": "Metal Toolchain",
           "category": "apple",
           "version": "",
-          "raw_output": "Asset Path: /System/Library/AssetsV2/com_apple_MobileAsset_MetalToolchain/e5b5544bf11850c8bd817f7702339b202c00661b.asset/AssetData\nBuild Version: 27B47\nStatus: installed\nToolchain Identifier: com.apple.dt.toolchain.Metal.32023.922.4\nToolchain Search Path: /private/var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.98BOEG",
+          "raw_output": "Asset Path: /System/Library/AssetsV2/com_apple_MobileAsset_MetalToolchain/e5b5544bf11850c8bd817f7702339b202c00661b.asset/AssetData\nBuild Version: 27B47\nStatus: installed\nToolchain Identifier: com.apple.dt.toolchain.Metal.32023.922.4\nToolchain Search Path: /private/var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.S6X4Hf",
           "executed_command": "xcodebuild -showComponent MetalToolchain"
         },
         {
@@ -42,7 +42,7 @@
           "name": "Rosetta",
           "category": "apple",
           "version": "",
-          "raw_output": "package-id: com.apple.pkg.RosettaUpdateAuto\nversion: 1.0.0.0.1792711153\nvolume: /\nlocation: /\ninstall-time: 1793119388",
+          "raw_output": "package-id: com.apple.pkg.RosettaUpdateAuto\nversion: 1.0.0.0.1793943009\nvolume: /\nlocation: /\ninstall-time: 1796147590",
           "executed_command": "pkgutil --pkg-info com.apple.pkg.RosettaUpdateAuto"
         },
         {
@@ -63,7 +63,7 @@
           "name": "Homebrew config",
           "category": "apple",
           "version": "",
-          "raw_output": "HOMEBREW_VERSION: 7.0.11\nORIGIN: https://github.com/Homebrew/brew\nHEAD: c6069d2a943b71b0a90d91fc1ac93cb9c1634dcc\nLast commit: 2 days ago\nBranch: stable\nCore tap: N/A\nCore cask tap: N/A\nHOMEBREW_PREFIX: /opt/homebrew\nHOMEBREW_CASK_OPTS: [\"--no-quarantine\"]\nHOMEBREW_NO_ANALYTICS: set\nHOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK: set\nHOMEBREW_NO_INSTALL_CLEANUP: set\nHomebrew Ruby: 4.0.9 =\u003e /opt/homebrew/Library/Homebrew/vendor/portable-ruby/4.0.9/bin/ruby\nCPU: 14-core 64-bit dunno\nClang: 21.0.0 build 2100\nGit: 2.56.0 =\u003e /opt/homebrew/opt/git/bin/git\nCurl: 8.23.0 =\u003e /opt/homebrew/opt/curl/bin/curl\nmacOS: 27.2-arm64\nCLT: 27.0.0.0.1788430756\nXcode: 27.2 =\u003e /Applications/Xcode-27.2.0.app/Contents/Developer\nMetal Toolchain: 27.0 (27B47)\nRosetta 2: false",
+          "raw_output": "HOMEBREW_VERSION: 7.0.18\nORIGIN: https://github.com/Homebrew/brew\nHEAD: 17fbd1a26be5a232c38ce78383adb3dd67c6eb13\nLast commit: 3 days ago\nBranch: stable\nCore tap JSON: 01 Dec 17:57 UTC\nCore cask tap JSON: 01 Dec 17:57 UTC\nHOMEBREW_PREFIX: /opt/homebrew\nHOMEBREW_CASK_OPTS: [\"--no-quarantine\"]\nHOMEBREW_NO_ANALYTICS: set\nHOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK: set\nHOMEBREW_NO_INSTALL_CLEANUP: set\nHomebrew Ruby: 4.0.10 =\u003e /opt/homebrew/Library/Homebrew/vendor/portable-ruby/4.0.10/bin/ruby\nCPU: 14-core 64-bit dunno\nClang: 21.0.0 build 2100\nGit: 2.56.1 =\u003e /opt/homebrew/opt/git/bin/git\nCurl: 8.23.0 =\u003e /opt/homebrew/opt/curl/bin/curl\nmacOS: 27.2.1-arm64\nCLT: 27.2.0.0.1792721180\nXcode: 27.2 =\u003e /Applications/Xcode-27.2.0.app/Contents/Developer\nMetal Toolchain: 27.0 (27B47)\nRosetta 2: false",
           "executed_command": "brew config"
         },
         {
@@ -77,7 +77,7 @@
           "name": "Cocoapods config",
           "category": "apple",
           "version": "",
-          "raw_output": "### Stack\n\n```\n   CocoaPods : 1.17.0\n        Ruby : ruby 4.0.6 (2026-07-14 revision 03b6d3f889) +PRISM [arm64-darwin27]\n    RubyGems : 4.0.16\n        Host : macOS 27.2 (26B123)\n       Xcode : 27.2 (27B48)\n         Git : git version 2.56.0\nRuby lib dir : /Users/vagrant/.asdf/installs/ruby/4.0.6/lib\nRepositories : master - git - https://github.com/CocoaPods/Specs.git @ 2c1a521a38090be8bab567df6844a209fdb7f400\n\n               trunk - CDN - https://cdn.cocoapods.org/\n```\n\n### Installation Source\n\n```\nExecutable Path: /Users/vagrant/.asdf/installs/ruby/4.0/bin/pod\n```\n\n### Plugins\n\n```\ncocoapods-deintegrate : 1.0.5\ncocoapods-plugins     : 1.0.0\ncocoapods-search      : 1.0.1\ncocoapods-trunk       : 1.6.0\ncocoapods-try         : 1.2.0\nslather               : 2.8.7\n```",
+          "raw_output": "### Stack\n\n```\n   CocoaPods : 1.17.0\n        Ruby : ruby 4.0.6 (2026-07-14 revision 03b6d3f889) +PRISM [arm64-darwin27]\n    RubyGems : 4.0.16\n        Host : macOS 27.2.1 (26B131)\n       Xcode : 27.2 (27B52)\n         Git : git version 2.56.1\nRuby lib dir : /Users/vagrant/.asdf/installs/ruby/4.0.6/lib\nRepositories : master - git - https://github.com/CocoaPods/Specs.git @ 022fc92c6bc7efff6f7d7bdf2cec5211c7246893\n\n               trunk - CDN - https://cdn.cocoapods.org/\n```\n\n### Installation Source\n\n```\nExecutable Path: /Users/vagrant/.asdf/installs/ruby/4.0/bin/pod\n```\n\n### Plugins\n\n```\ncocoapods-deintegrate : 1.0.5\ncocoapods-plugins     : 1.0.0\ncocoapods-search      : 1.0.1\ncocoapods-trunk       : 1.6.0\ncocoapods-try         : 1.2.0\nslather               : 2.8.7\n```",
           "executed_command": "pod env"
         },
         {
