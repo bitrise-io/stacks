@@ -21,7 +21,7 @@ defaults:
 jobs:
   # Build job
   build:
-    runs-on: image:linux-docker-bitvirt
+    runs-on: bitrise-runner-stacks
     timeout-minutes: 10
     steps:
       - name: Setup Hugo
