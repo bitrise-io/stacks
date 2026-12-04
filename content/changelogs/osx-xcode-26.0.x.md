@@ -6,14 +6,10 @@ type: basic_page
 
 ## Updates
 
-### Stack update `v2026-11-12` (released 2026-11-13)
+### Stack update `v2026-11-12` (released 2026-12-04)
 
-- Homebrew `ca-certificates` upgrade: `2026-10-20` -> `2026-11-05`
-- Homebrew `gettext` upgrade: `0.26` -> `1.0`
-- Git upgrade: `2.51.0` -> `2.56.1`
-- Homebrew `json-c` is now preinstalled (at version `0.19`)
-- Homebrew `libunistring` upgrade: `1.3` -> `1.5`
-- Homebrew `pcre2` upgrade: `10.46` -> `10.49`
+- Git upgrade: `2.51.0` -> `2.56.1` to address the [Git recursive clone](https://nvd.nist.gov/vuln/detail/CVE-2026-111760) vulnerability
+- Homebrew package upgrades
 
 ### Stack update `v2026-10-23` (released 2026-10-26)
 
