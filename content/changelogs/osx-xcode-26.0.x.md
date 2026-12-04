@@ -6,6 +6,10 @@ type: basic_page
 
 ## Updates
 
+### Stack update `v2026-11-12` (released 2026-12-04)
+
+- Git upgrade: `2.51.0` -> `2.56.1` to address the [Git recursive clone](https://nvd.nist.gov/vuln/detail/CVE-2026-111760) vulnerability
+
 ### Stack update `v2026-10-23` (released 2026-10-26)
 
 - Next to [Apple's immediate certificate revocations](https://support.apple.com/en-us/149555), we untrust the [compromised eMudhra intermediate CAs](https://emudhra.we-have-a-problem.com/) in Homebrew's trust store:
