@@ -6,6 +6,14 @@ type: basic_page
 
 ## Updates
 
+### Stack update `v2026-12-08`
+
+- Sentry CLI upgrade: `3.8.2` -> `4.7.0`; the CLI binary is now called `sentry` instead of `sentry-cli`.
+- ripgrep upgrade: `15.2.0` -> `16.0.0`
+- libpq upgrade: `18.7` -> `19.0`
+- openupm-cli upgrade: `4.5.3` -> `5.0.8`
+- Homebrew package upgrades
+
 ### Stack update `v2026-11-16` (released 2026-11-17)
 
 - Homebrew package upgrades
