@@ -6,6 +6,7 @@ type: basic_page
 
 This AMI listing has multiple actively updated versions:
 
+- [macOS Tahoe with Xcode 27.x](../../stack_reports/aws/aws-mac-virtualized-tahoe27.md)
 - [macOS Tahoe with Xcode 26.4 - 26.6](../../stack_reports/aws/aws-mac-virtualized-tahoe26.md)
 - [macOS Sequoia with Xcode 26.0-26.2](../../stack_reports/aws/aws-mac-virtualized-sequoia26.md)
 - [macOS Sequoia with Xcode 16.3-16.4](../../stack_reports/aws/aws-mac-virtualized-sequoia16.md)
@@ -16,6 +17,21 @@ Learn more [how to get notified of updates]({{% ref "/tips/Get notified" %}}).
 {{< /hint >}}
 
 ## Updates
+
+### AMI version `2026W45-tahoe27`
+
+Updated version of the [macOS Tahoe with Xcode 27.x stack](../../stack_reports/aws/aws-mac-virtualized-tahoe27.md) with the following Xcode versions:
+- Xcode 27.x
+
+#### AMIs by Region
+- **eu-west-1**:      ami-0edee5805a01cb01a
+- **eu-central-1**:   ami-053263582f1188d80
+- **ca-central-1**:   ami-09268c7eae7a3d24a
+- **ap-southeast-1**: ami-0a49c6c9e65eaf29e
+- **ap-southeast-2**: ami-090f3e4a054ecf2a3
+- **us-east-1**:      ami-03bb5114f0d66a48d
+- **us-east-2**:      ami-00b52d1700f89abd1
+- **us-west-2**:      ami-0122f2925cff3b5cf
 
 ### AMI version `2026W28-tahoe26`
 
