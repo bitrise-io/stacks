@@ -6,6 +6,13 @@ type: basic_page
 
 ## Updates
 
+### Stack update `v2026-12-08`
+
+- `gnu-tar` is now preinstalled
+- ripgrep upgrade: `15.2.0` -> `16.0.0`
+- Sentry CLI upgrade: `3.8.2` -> `4.7.0`, now invoked as `sentry` instead of `sentry-cli`
+- Homebrew package upgrades
+
 ### Stack update `v2026-11-16` (released 2026-11-17)
 
 - Homebrew package upgrades
