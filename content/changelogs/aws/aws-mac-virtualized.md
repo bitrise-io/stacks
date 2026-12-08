@@ -21,7 +21,9 @@ Learn more [how to get notified of updates]({{% ref "/tips/Get notified" %}}).
 ### AMI version `2026W45-tahoe27`
 
 Updated version of the [macOS Tahoe with Xcode 27.x stack](../../stack_reports/aws/aws-mac-virtualized-tahoe27.md) with the following Xcode versions:
-- Xcode 27.x
+- Xcode 27.0
+- Xcode 27.1
+- Xcode 27.2
 
 #### AMIs by Region
 - **eu-west-1**:      ami-0edee5805a01cb01a
