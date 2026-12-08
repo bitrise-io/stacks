@@ -8,9 +8,8 @@ type: basic_page
 
 ### Stack update `v2026-12-08`
 
-- `gnu-tar` is now preinstalled
-- ripgrep upgrade: `15.2.0` -> `16.0.0`
-- Sentry CLI upgrade: `3.8.2` -> `4.7.0`, now invoked as `sentry` instead of `sentry-cli`
+- [GNU version of tar](https://formulae.brew.sh/formula/gnu-tar) is now preinstalled and available in `$PATH` as `gtar`.
+- Sentry CLI upgrade: `3.8.2` -> `4.7.0`, now invoked as `sentry` instead of `sentry-cli`. See [Sentry CLI migration notes](https://cli.sentry.dev/migrating-from-v3/) for details.
 - Homebrew package upgrades
 
 ### Stack update `v2026-11-16` (released 2026-11-17)
