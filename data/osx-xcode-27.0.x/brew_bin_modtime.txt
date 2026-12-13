@@ -34,7 +34,7 @@ bdftogd Sep 15 08:15:50 2026
 bisect-create Sep 15 07:43:28 2026
 bomtool Sep 15 08:00:59 2026
 bq Sep 15 07:44:02 2026
-brew Sep 15 07:41:10 2026
+brew Dec 11 10:15:14 2026
 brotli Sep 15 07:43:39 2026
 bsqldb Sep 15 08:15:50 2026
 bsqlodbc Sep 15 08:15:50 2026
@@ -282,6 +282,7 @@ gsutil Sep 15 07:44:02 2026
 gsync Sep 15 07:43:44 2026
 gtac Sep 15 07:43:44 2026
 gtail Sep 15 07:43:44 2026
+gtar Dec 11 10:15:25 2026
 gtee Sep 15 07:43:44 2026
 gtest Sep 15 07:43:44 2026
 gtester Sep 15 07:43:21 2026
