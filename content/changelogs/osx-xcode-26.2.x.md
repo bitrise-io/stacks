@@ -6,6 +6,10 @@ type: basic_page
 
 ## Updates
 
+### Stack update `v2026-12-10` (released 2026-12-13)
+
+- New preinstalled CLI tool: `gnu-tar`
+
 ### Stack update `v2026-11-12` (released 2026-12-04)
 
 - Git upgrade: `2.51.0` -> `2.56.1` to address the [Git recursive clone](https://nvd.nist.gov/vuln/detail/CVE-2026-111760) vulnerability
