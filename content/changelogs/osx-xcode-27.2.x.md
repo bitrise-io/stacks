@@ -6,6 +6,10 @@ type: basic_page
 
 ## Updates
 
+### Stack update `v2026-12-11` (released 2026-12-13)
+
+- [GNU version of tar](https://formulae.brew.sh/formula/gnu-tar) is now preinstalled and available in `$PATH` as `gtar`.
+
 ### Stack update `v2026-11-12`
 
 - Git upgrade: `2.55.0` -> `2.56.1`
