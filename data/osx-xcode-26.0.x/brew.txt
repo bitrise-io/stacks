@@ -45,6 +45,7 @@ git-lfs 3.7.0
 glib 2.84.4
 glog 0.6.0
 gmp 6.3.0
+gnu-tar 1.35_1
 gnupg 2.4.8
 gnutls 3.8.10
 graphite2 1.3.14
