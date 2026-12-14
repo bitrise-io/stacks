@@ -36,7 +36,7 @@ bisect-create Jun 30 08:15:37 2026
 bjoentegaard Sep 2 09:06:49 2025
 bomtool Sep 2 09:23:39 2025
 bq Sep 2 09:09:08 2025
-brew Sep 25 15:30:27 2026
+brew Dec 10 20:02:51 2026
 brotli Sep 2 09:06:44 2025
 bsqldb Sep 2 09:38:21 2025
 bsqlodbc Sep 2 09:38:21 2025
@@ -313,6 +313,7 @@ gsutil Sep 2 09:09:08 2025
 gsync Sep 2 09:07:31 2025
 gtac Sep 2 09:07:31 2025
 gtail Sep 2 09:07:31 2025
+gtar Dec 10 20:03:06 2026
 gtee Sep 2 09:07:31 2025
 gtest Sep 2 09:07:31 2025
 gtester Sep 2 09:06:50 2025
