@@ -7,7 +7,7 @@
           "name": "macOS system overview",
           "category": "os",
           "version": "",
-          "raw_output": "Software:\n\n    System Software Overview:\n\n      System Version: macOS 27.0.1 (26A434)\n      Kernel Version: Darwin 27.0.0\n      Boot Volume: Macintosh HD\n      Boot Mode: Normal\n      Computer Name: vm-osx-27-edge-g2.mac.m4pro.14c-54g-60779c7b-7a66-44df-8345-c5d74a0adffe\n      User Name: vagrant (vagrant)\n      Secure Virtual Memory: Enabled\n      System Integrity Protection: Disabled\n      Time since boot: 30 seconds",
+          "raw_output": "Software:\n\n    System Software Overview:\n\n      System Version: macOS 27.0.1 (26A434)\n      Kernel Version: Darwin 27.0.0\n      Boot Volume: Macintosh HD\n      Boot Mode: Normal\n      Computer Name: vm-osx-27-edge-g2.mac.m4pro.14c-54g-7b20384e-0a0e-4f76-ab38-cceb9f6d8f29\n      User Name: vagrant (vagrant)\n      Secure Virtual Memory: Enabled\n      System Integrity Protection: Disabled\n      Time since boot: 28 seconds",
           "executed_command": "system_profiler SPSoftwareDataType"
         },
         {
