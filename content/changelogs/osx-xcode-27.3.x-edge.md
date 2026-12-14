@@ -6,6 +6,10 @@ type: basic_page
 
 ## Updates
 
+### Stack update `v2026-12-10` (released 2026-12-14)
+
+- Homebrew package upgrades
+
 ### Stack update `v2026-12-08`
 
 - [Xcode 27.3 RC](https://developer.apple.com/documentation/xcode-release-notes/xcode-27_3-release-notes) (build `27C47`)
