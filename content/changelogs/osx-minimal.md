@@ -12,7 +12,7 @@ Please note:
 
 ## Updates
 
-### Stack update `v2026-12-10` (released 2026-12-13)
+### Stack update `v2026-12-10` (released 2026-12-14)
 
 - macOS update `27.2.1 (26B131)` -> `27.3 (26C60)`
 - Homebrew package upgrades
