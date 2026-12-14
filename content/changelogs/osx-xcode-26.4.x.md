@@ -8,7 +8,7 @@ type: basic_page
 
 ### Stack update `v2026-12-10` (released 2026-12-14)
 
-- New preinstalled CLI tool: `gnu-tar`
+- [GNU version of tar](https://formulae.brew.sh/formula/gnu-tar) is now preinstalled and available in `$PATH` as `gtar`.
 
 ### Stack update `v2026-11-12` (released 2026-12-04)
 
