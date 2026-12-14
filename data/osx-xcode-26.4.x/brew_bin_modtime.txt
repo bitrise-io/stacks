@@ -36,7 +36,7 @@ benchmark_xl Mar 25 09:14:29 2026
 bisect-create Jun 26 10:21:37 2026
 bomtool Mar 25 09:28:55 2026
 bq Mar 25 09:15:55 2026
-brew Sep 25 15:36:36 2026
+brew Dec 10 19:53:11 2026
 brotli Mar 25 09:12:44 2026
 bsqldb Mar 25 09:42:51 2026
 bsqlodbc Mar 25 09:42:51 2026
@@ -298,6 +298,7 @@ gsutil Mar 25 09:15:55 2026
 gsync Mar 25 09:14:19 2026
 gtac Mar 25 09:14:19 2026
 gtail Mar 25 09:14:19 2026
+gtar Dec 10 19:53:27 2026
 gtee Mar 25 09:14:19 2026
 gtest Mar 25 09:14:19 2026
 gtester Mar 25 09:13:33 2026
