@@ -6,7 +6,7 @@ type: basic_page
 
 ## Updates
 
-### Stack update `v2026-12-10` (released 2026-12-13)
+### Stack update `v2026-12-10` (released 2026-12-14)
 
 - New preinstalled CLI tool: `gnu-tar`
 
