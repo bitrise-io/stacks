@@ -21,7 +21,7 @@
           "name": "Metal Toolchain",
           "category": "apple",
           "version": "",
-          "raw_output": "Asset Path: /System/Library/AssetsV2/com_apple_MobileAsset_MetalToolchain/389a215aea89fda945178f9fb8bcdc6aa0e20570.asset/AssetData\nBuild Version: 27A266a\nStatus: installed\nToolchain Identifier: com.apple.dt.toolchain.Metal.32023.921.5\nToolchain Search Path: /private/var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.1.266.1.lbACJa",
+          "raw_output": "Asset Path: /System/Library/AssetsV2/com_apple_MobileAsset_MetalToolchain/389a215aea89fda945178f9fb8bcdc6aa0e20570.asset/AssetData\nBuild Version: 27A266a\nStatus: installed\nToolchain Identifier: com.apple.dt.toolchain.Metal.32023.921.5\nToolchain Search Path: /private/var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.1.266.1.yoRGhh",
           "executed_command": "xcodebuild -showComponent MetalToolchain"
         },
         {
@@ -42,7 +42,7 @@
           "name": "Rosetta",
           "category": "apple",
           "version": "",
-          "raw_output": "package-id: com.apple.pkg.RosettaUpdateAuto\nversion: 1.0.0.0.1790234402\nvolume: /\nlocation: /\ninstall-time: 1796716907",
+          "raw_output": "package-id: com.apple.pkg.RosettaUpdateAuto\nversion: 1.0.0.0.1790234402\nvolume: /\nlocation: /\ninstall-time: 1796932347",
           "executed_command": "pkgutil --pkg-info com.apple.pkg.RosettaUpdateAuto"
         },
         {
@@ -70,7 +70,7 @@
           "name": "Homebrew config",
           "category": "apple",
           "version": "",
-          "raw_output": "HOMEBREW_VERSION: 7.0.20\nORIGIN: https://github.com/Homebrew/brew\nHEAD: 80d61bb6f2b3fcd63005e14c4bd5752ca7a81cf1\nLast commit: 19 hours ago\nBranch: stable\nCore tap JSON: 08 Dec 08:15 UTC\nCore cask tap JSON: 08 Dec 08:15 UTC\nHOMEBREW_PREFIX: /opt/homebrew\nHOMEBREW_CASK_OPTS: [\"--no-quarantine\"]\nHOMEBREW_NO_ANALYTICS: set\nHOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK: set\nHOMEBREW_NO_INSTALL_CLEANUP: set\nHomebrew Ruby: 4.0.10 =\u003e /opt/homebrew/Library/Homebrew/vendor/portable-ruby/4.0.10/bin/ruby\nCPU: 14-core 64-bit dunno\nClang: 21.0.0 build 2100\nGit: 2.56.1 =\u003e /opt/homebrew/opt/git/bin/git\nCurl: 8.23.0 =\u003e /opt/homebrew/opt/curl/bin/curl\nmacOS: 27.0.1-arm64\nCLT: 27.0.0.0.1788430756\nXcode: 27.0 =\u003e /Applications/Xcode-27.0.0.app/Contents/Developer\nMetal Toolchain: 27.1 (27A266)\nRosetta 2: false",
+          "raw_output": "HOMEBREW_VERSION: 7.0.20\nORIGIN: https://github.com/Homebrew/brew\nHEAD: 80d61bb6f2b3fcd63005e14c4bd5752ca7a81cf1\nLast commit: 7 days ago\nBranch: stable\nCore tap JSON: 10 Dec 19:56 UTC\nCore cask tap JSON: 10 Dec 19:56 UTC\nHOMEBREW_PREFIX: /opt/homebrew\nHOMEBREW_CASK_OPTS: [\"--no-quarantine\"]\nHOMEBREW_NO_ANALYTICS: set\nHOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK: set\nHOMEBREW_NO_INSTALL_CLEANUP: set\nHomebrew Ruby: 4.0.10 =\u003e /opt/homebrew/Library/Homebrew/vendor/portable-ruby/4.0.10/bin/ruby\nCPU: 14-core 64-bit dunno\nClang: 21.0.0 build 2100\nGit: 2.56.1 =\u003e /opt/homebrew/opt/git/bin/git\nCurl: 8.23.0 =\u003e /opt/homebrew/opt/curl/bin/curl\nmacOS: 27.0.1-arm64\nCLT: 27.0.0.0.1788430756\nXcode: 27.0 =\u003e /Applications/Xcode-27.0.0.app/Contents/Developer\nMetal Toolchain: 27.1 (27A266)\nRosetta 2: false",
           "executed_command": "brew config"
         },
         {
