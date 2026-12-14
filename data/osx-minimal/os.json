@@ -7,21 +7,21 @@
           "name": "macOS system overview",
           "category": "os",
           "version": "",
-          "raw_output": "Software:\n\n    System Software Overview:\n\n      System Version: macOS 27.2.1 (26B131)\n      Kernel Version: Darwin 27.2.0\n      Boot Volume: Macintosh HD\n      Boot Mode: Normal\n      Computer Name: vm-osx-goldengate-g2.mac.m4pro.14c-54g-9dceb47b-0475-4fe2-aa80-9fca2ce1ec0f\n      User Name: vagrant (vagrant)\n      Secure Virtual Memory: Enabled\n      System Integrity Protection: Disabled\n      Time since boot: 27 seconds",
+          "raw_output": "Software:\n\n    System Software Overview:\n\n      System Version: macOS 27.3 (26C60)\n      Kernel Version: Darwin 27.3.0\n      Boot Volume: Macintosh HD\n      Boot Mode: Normal\n      Computer Name: vm-osx-goldengate-g2.mac.m4pro.14c-54g-786d4728-78c3-44c8-a95c-97c1c3249c65\n      User Name: vagrant (vagrant)\n      Secure Virtual Memory: Enabled\n      System Integrity Protection: Disabled\n      Time since boot: 31 seconds",
           "executed_command": "system_profiler SPSoftwareDataType"
         },
         {
           "name": "Disk space",
           "category": "os",
           "version": "",
-          "raw_output": "Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on\n/dev/disk2s1s1    209G     14G    123G    11%    487k  1.2G    0%   /",
+          "raw_output": "Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on\n/dev/disk2s1s1    137G     14G     52G    21%    493k  511M    0%   /",
           "executed_command": "df -H /"
         },
         {
           "name": "OpenSSH",
           "category": "os",
           "version": "",
-          "raw_output": "OpenSSH_10.5p1, LibreSSL 3.3.6",
+          "raw_output": "OpenSSH_10.6p1, LibreSSL 3.3.6",
           "executed_command": "ssh -V"
         }
       ],

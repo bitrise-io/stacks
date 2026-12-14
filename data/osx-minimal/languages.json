@@ -62,8 +62,8 @@
         {
           "name": "Kotlin",
           "category": "languages",
-          "version": "2.4.21",
-          "raw_output": "Kotlin version 2.4.21 (JRE 17.0.21.1+2)",
+          "version": "2.5.0",
+          "raw_output": "warning: the 'kotlin' executable is deprecated; use 'kotlinr' instead to avoid ambiguity with the Kotlin toolchain's 'kotlin' command.\nKotlin version 2.5.0 (JRE 17.0.21.1+2)",
           "executed_command": "kotlin -version"
         }
       ],

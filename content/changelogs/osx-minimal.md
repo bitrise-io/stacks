@@ -12,6 +12,11 @@ Please note:
 
 ## Updates
 
+### Stack update `v2026-12-10` (released 2026-12-14)
+
+- macOS update `27.2.1 (26B131)` -> `27.3 (26C60)`
+- Homebrew package upgrades
+
 ### Stack update `v2026-12-01` (released 2026-12-02)
 
 - [Xcode 27.2](https://developer.apple.com/documentation/xcode-release-notes/xcode-27_2-release-notes) (build `27B52`)
