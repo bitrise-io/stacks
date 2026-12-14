@@ -41,8 +41,8 @@
         {
           "name": "AWS CLI",
           "category": "tools",
-          "version": "2.43.4",
-          "raw_output": "aws-cli/2.43.4 Python/3.15.2 Darwin/27.0.0 source/arm64",
+          "version": "2.43.5",
+          "raw_output": "aws-cli/2.43.5 Python/3.15.3 Darwin/27.0.0 source/arm64",
           "executed_command": "aws --version"
         },
         {
@@ -139,8 +139,8 @@
         {
           "name": "Sentry CLI",
           "category": "tools",
-          "version": "4.7.0",
-          "raw_output": "4.7.0",
+          "version": "4.8.0",
+          "raw_output": "4.8.0",
           "executed_command": "sentry --version"
         }
       ],
