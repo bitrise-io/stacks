@@ -4,7 +4,6 @@ summary: macOS stack for building with Xcode 27.3
 platform: macOS
 xcode: "27.3"
 flavor: stable
-draft: true
 weight: 38
 ---
 
