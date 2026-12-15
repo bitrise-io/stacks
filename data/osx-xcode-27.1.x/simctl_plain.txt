@@ -139,13 +139,17 @@ iOS 27.0 (27.0 - 24A434) - com.apple.CoreSimulator.SimRuntime.iOS-27-0
 iOS 27.1 (27.1 - 24A94425) - com.apple.CoreSimulator.SimRuntime.iOS-27-1
 iOS 27.2 (27.2 - 24B8117) - com.apple.CoreSimulator.SimRuntime.iOS-27-2
 iOS 27.2 (27.2 - 24B91016s) - com.apple.CoreSimulator.SimRuntime.iOS-27-2-iPhone19-4
+iOS 27.3 (27.3 - 24C64) - com.apple.CoreSimulator.SimRuntime.iOS-27-3
 tvOS 27.0 (27.0 - 24J360) - com.apple.CoreSimulator.SimRuntime.tvOS-27-0
 tvOS 27.2 (27.2 - 24K150) - com.apple.CoreSimulator.SimRuntime.tvOS-27-2
+tvOS 27.3 (27.3 - 24K310) - com.apple.CoreSimulator.SimRuntime.tvOS-27-3
 watchOS 26.5 (26.5 - 23T570) - com.apple.CoreSimulator.SimRuntime.watchOS-26-5
 watchOS 27.0 (27.0 - 24R362) - com.apple.CoreSimulator.SimRuntime.watchOS-27-0
 watchOS 27.2 (27.2 - 24S118) - com.apple.CoreSimulator.SimRuntime.watchOS-27-2
+watchOS 27.3 (27.3 - 24S308) - com.apple.CoreSimulator.SimRuntime.watchOS-27-3
 visionOS 27.0 (27.0 - 24M362) - com.apple.CoreSimulator.SimRuntime.xrOS-27-0
 visionOS 27.2 (27.2 - 24N120) - com.apple.CoreSimulator.SimRuntime.xrOS-27-2
+visionOS 27.3 (27.3 - 24N310) - com.apple.CoreSimulator.SimRuntime.xrOS-27-3
 == Devices ==
 -- iOS 18.6 --
     iPhone 16 Pro (1305AE62-8CF8-4D7D-AA37-5A9E3FBB69AE) (Shutdown) 
@@ -195,21 +199,38 @@ visionOS 27.2 (27.2 - 24N120) - com.apple.CoreSimulator.SimRuntime.xrOS-27-2
     iPhone 17e (F129E8B8-6BD4-4FAC-8847-5C7D4DEEE339) (Shutdown) 
     iPhone Air (A0781006-8243-4785-BBF5-3A9A9D6F331B) (Shutdown) 
     iPhone 17 (1F8CFD24-1DD7-49A0-9319-76694B14C122) (Shutdown) 
-    Bitrise iOS default (3E820E43-6045-4CA8-A349-5D3F020B2E3C) (Shutdown) 
+    iPad mini (A20 Pro) (F0C6B595-F838-4AAD-BF3E-0534B2ED7F0D) (Shutdown) 
     iPad Pro 13-inch (M5) (435285FA-8287-4873-9661-9A191A62CF38) (Shutdown) 
+    iPad Pro 11-inch (M5) (65A17DE5-84D6-4706-B116-4B00BE0DCEC5) (Shutdown) 
     iPad Air 13-inch (M4) (C6E96804-9C40-464B-933F-07B343B3EB11) (Shutdown) 
     iPad Air 11-inch (M4) (18592480-6697-4B81-A46A-641B637E8F2A) (Shutdown) 
     iPad (A16) (0249FCC1-7040-400A-B07B-CB199807FD31) (Shutdown) 
-    iPad mini (A20 Pro) (F0C6B595-F838-4AAD-BF3E-0534B2ED7F0D) (Shutdown) 
-    iPad Pro 11-inch (M5) (65A17DE5-84D6-4706-B116-4B00BE0DCEC5) (Shutdown) 
+    Bitrise iOS default (3E820E43-6045-4CA8-A349-5D3F020B2E3C) (Shutdown) 
 -- iOS 27.2 --
     iPhone Duo (215FDBEE-DC05-474F-B32B-6F0B5167A3C2) (Shutdown) 
+-- iOS 27.3 --
+    iPhone 18 Pro (49807835-2486-4F03-96D3-B4C1838D1AEC) (Shutdown) 
+    iPhone 18 Pro Max (DC3E310B-1743-4C29-BE6B-42097A4903BE) (Shutdown) 
+    iPhone Duo (498E60E0-62FD-4D34-A30D-1CEE0BF34ACE) (Shutdown) 
+    iPhone 17e (7A868F0F-929E-4D5B-99E0-80E9B1D5E17D) (Shutdown) 
+    iPhone Air (CCD8A5ED-3FE5-4350-92BB-724E5B6F2776) (Shutdown) 
+    iPhone 17 (9B72D642-3F84-4B3B-9CB4-93E2F62A1ADF) (Shutdown) 
+    Bitrise iOS default (3DA5F57C-7F65-4A40-9513-8A93935AD14F) (Shutdown) 
+    iPad mini (A20 Pro) (37422AF9-D6C7-4AD0-A713-A5F7FFD85085) (Shutdown) 
+    iPad Pro 13-inch (M5) (B4E4F7B8-E237-4F59-953C-66BAA0A6C7C7) (Shutdown) 
+    iPad Pro 11-inch (M5) (9356A67A-B06E-460C-BEAF-D81385BA151C) (Shutdown) 
+    iPad Air 13-inch (M4) (A434C4F3-FBC8-4179-9CB2-430F221B04E9) (Shutdown) 
+    iPad Air 11-inch (M4) (8FC0CE1A-A291-4FA6-9258-A46DF03980DE) (Shutdown) 
+    iPad (A16) (F150A775-D6FE-41FB-8028-2BD96A1CA4E9) (Shutdown) 
 -- tvOS 27.0 --
     Apple TV 4K (3rd generation) (8666D198-8956-430C-9DCC-AE13D88DF234) (Shutdown) 
     Apple TV 4K (3rd generation) (at 1080p) (82846494-9964-4ADC-B95C-4BCE51330481) (Shutdown) 
 -- tvOS 27.2 --
     Apple TV 4K (4th generation) (F394C033-5777-4E6C-A660-9FF583C81FAE) (Shutdown) 
     Apple TV 4K (4th generation) (at 1080p) (673D8B5D-7726-489D-BAC3-83A2072C5C3B) (Shutdown) 
+-- tvOS 27.3 --
+    Apple TV 4K (4th generation) (2F59DCE8-52C4-4344-B7F1-A1A48EB114E2) (Shutdown) 
+    Apple TV 4K (4th generation) (at 1080p) (C1A456C8-DC94-4E06-BC47-FFC1233B60D5) (Shutdown) 
 -- watchOS 26.5 --
     Apple Watch Series 11 (46mm) (DF9536B7-B5D8-489D-AFEB-D42D4AF1A571) (Shutdown) 
     Apple Watch Series 11 (42mm) (F3742C14-211E-4081-9B94-624EBC03F562) (Shutdown) 
@@ -228,10 +249,18 @@ visionOS 27.2 (27.2 - 24N120) - com.apple.CoreSimulator.SimRuntime.xrOS-27-2
     Apple Watch Ultra 4 (49mm) (1214CDD0-1E58-4623-8AE8-CD6FA59ED04E) (Shutdown) 
     Apple Watch SE 3 (44mm) (EC10686E-4BD3-403D-BB0F-16B4E5BEF298) (Shutdown) 
     Apple Watch SE 3 (40mm) (9EC85AD3-AE1B-4CF0-98E9-493BB4125E16) (Shutdown) 
+-- watchOS 27.3 --
+    Apple Watch Series 12 (46mm) (83329BE0-A2F0-45A9-88C5-035200F07173) (Shutdown) 
+    Apple Watch Series 12 (42mm) (381FE445-240D-427A-973C-64BC7E391BD0) (Shutdown) 
+    Apple Watch Ultra 4 (49mm) (2B8B7C3F-6300-4300-BA85-AF7EBE256448) (Shutdown) 
+    Apple Watch SE 3 (44mm) (4AC12743-C4FA-4F33-9100-16E723A48EF0) (Shutdown) 
+    Apple Watch SE 3 (40mm) (F4DA254F-2321-49B3-9AE2-CB98B3B308D7) (Shutdown) 
 -- visionOS 27.0 --
     Apple Vision Pro (823FF754-40ED-43FD-BA29-A41277140DCE) (Shutdown) 
 -- visionOS 27.2 --
     Apple Vision Pro (7C0F9554-A7AD-40C1-AAA8-56E20C7A5F17) (Shutdown) 
+-- visionOS 27.3 --
+    Apple Vision Pro (AB67183D-3D68-4DA3-AA9E-97DC3D258A0E) (Shutdown) 
 == Device Pairs ==
 6B495022-69A6-4106-ADCF-54BED7CD35A3 (active, disconnected)
     Watch: Apple Watch Series 12 (46mm) (2F3A6299-1047-41A4-822E-E0D46847EE98) (Shutdown)
@@ -251,3 +280,12 @@ CB1BB803-661E-4C41-8FD6-ED0C14F80BE8 (active, disconnected)
 2BB6C4BD-46DE-4F41-913A-B6108E67DB60 (active, disconnected)
     Watch: Apple Watch Ultra 4 (49mm) (1214CDD0-1E58-4623-8AE8-CD6FA59ED04E) (Shutdown)
     Phone: iPhone 17 (1F8CFD24-1DD7-49A0-9319-76694B14C122) (Shutdown)
+3D1A9E0C-CB61-4892-9EA2-423ED9539541 (active, disconnected)
+    Watch: Apple Watch Series 12 (46mm) (83329BE0-A2F0-45A9-88C5-035200F07173) (Shutdown)
+    Phone: iPhone Duo (498E60E0-62FD-4D34-A30D-1CEE0BF34ACE) (Shutdown)
+A8B57DB8-F8D3-445C-A8ED-3B6DC00463BF (active, disconnected)
+    Watch: Apple Watch Series 12 (42mm) (381FE445-240D-427A-973C-64BC7E391BD0) (Shutdown)
+    Phone: iPhone Air (CCD8A5ED-3FE5-4350-92BB-724E5B6F2776) (Shutdown)
+1DF9C591-C08E-41B9-B2B4-DC9895D5C599 (active, disconnected)
+    Watch: Apple Watch Ultra 4 (49mm) (2B8B7C3F-6300-4300-BA85-AF7EBE256448) (Shutdown)
+    Phone: iPhone 17 (9B72D642-3F84-4B3B-9CB4-93E2F62A1ADF) (Shutdown)
