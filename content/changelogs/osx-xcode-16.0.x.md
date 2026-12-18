@@ -6,6 +6,10 @@ type: basic_page
 
 ## Updates
 
+### Stack update `v2026-12-15` (released 2026-12-16)
+
+- No user-facing changes
+
 ### Notice `v2026-10-26`
 
 {{< hint warning >}}
