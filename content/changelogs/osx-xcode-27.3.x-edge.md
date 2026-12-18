@@ -6,6 +6,11 @@ type: basic_page
 
 ## Updates
 
+### Stack update `v2026-12-16` (released 2026-12-17)
+
+- macOS update `27.0.1 (26A434)` -> `27.3 (26C62)`
+- Homebrew package upgrades
+
 ### Stack update `v2026-12-10` (released 2026-12-14)
 
 - Homebrew package upgrades
