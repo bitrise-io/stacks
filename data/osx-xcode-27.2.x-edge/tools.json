@@ -20,8 +20,8 @@
         {
           "name": "GitHub CLI",
           "category": "tools",
-          "version": "2.106.1",
-          "raw_output": "gh version 2.106.1 (2026-12-03)\nhttps://github.com/cli/cli/releases/tag/v2.106.1",
+          "version": "2.107.0",
+          "raw_output": "gh version 2.107.0 (2026-12-10)\nhttps://github.com/cli/cli/releases/tag/v2.107.0",
           "executed_command": "gh --version"
         },
         {
@@ -34,15 +34,15 @@
         {
           "name": "yq",
           "category": "tools",
-          "version": "4.54.3",
-          "raw_output": "yq (https://github.com/mikefarah/yq/) version v4.54.3",
+          "version": "4.55.1",
+          "raw_output": "yq (https://github.com/mikefarah/yq/) version v4.55.1",
           "executed_command": "yq --version"
         },
         {
           "name": "AWS CLI",
           "category": "tools",
-          "version": "2.43.5",
-          "raw_output": "aws-cli/2.43.5 Python/3.15.3 Darwin/27.0.0 source/arm64",
+          "version": "2.44.1",
+          "raw_output": "aws-cli/2.44.1 Python/3.15.3 Darwin/27.3.0 source/arm64",
           "executed_command": "aws --version"
         },
         {
@@ -76,8 +76,8 @@
         {
           "name": "Firebase",
           "category": "tools",
-          "version": "15.38.1",
-          "raw_output": "15.38.1",
+          "version": "15.40.0",
+          "raw_output": "15.40.0",
           "executed_command": "firebase --version"
         },
         {
@@ -133,7 +133,7 @@
           "name": "Fastlane",
           "category": "tools",
           "version": "",
-          "raw_output": "fastlane installation at path:\n/Users/vagrant/.asdf/installs/ruby/4.0.6/lib/ruby/gems/4.0.0/gems/fastlane-2.242.0/bin/fastlane\n-----------------------------\nfastlane 2.242.0",
+          "raw_output": "fastlane installation at path:\n/Users/vagrant/.asdf/installs/ruby/4.0.6/lib/ruby/gems/4.0.0/gems/fastlane-2.243.0/bin/fastlane\n-----------------------------\nfastlane 2.243.0",
           "executed_command": "fastlane --version"
         },
         {
