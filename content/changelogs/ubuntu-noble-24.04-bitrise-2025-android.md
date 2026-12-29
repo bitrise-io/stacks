@@ -6,7 +6,7 @@ type: basic_page
 
 ## Updates
 
-### Stack update `v2026-12-29`
+### Stack update `v2026-12-29` (released 2026-12-30)
 
 - Fastlane upgrade: `2.242.0` -> `2.243.0`
 - Update system `ca-certificates` (includes removal of the [remaining emSign CAs](https://ubuntu.com/security/notices/USN-9225-1))

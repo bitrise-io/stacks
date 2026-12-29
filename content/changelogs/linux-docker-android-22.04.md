@@ -8,7 +8,7 @@ Read the [deprecation announcement]({{% ref "/announcements/Deprecating Ubuntu 2
 
 ## Updates
 
-### Stack update `v2026-12-29`
+### Stack update `v2026-12-29` (released 2026-12-30)
 
 - Java upgrades: OpenJDK 8, 11, 17, 21 patch updates (includes fix for [Java4Shell](https://nvd.nist.gov/vuln/detail/CVE-2026-114938))
 - Git upgrade: `2.54.0` -> `2.56.1` (includes fix for [Git recursive clone](https://nvd.nist.gov/vuln/detail/CVE-2026-111760))

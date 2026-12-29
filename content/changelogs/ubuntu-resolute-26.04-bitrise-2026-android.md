@@ -6,7 +6,7 @@ type: basic_page
 
 ## Updates
 
-### Stack update `v2026-12-29`
+### Stack update `v2026-12-29` (released 2026-12-30)
 
 - Fastlane upgrade: `2.242.0` -> `2.243.0`
 - Firebase CLI upgrade: `15.37.0` -> `16.0.1`
