@@ -10,9 +10,9 @@ Read the [deprecation announcement]({{% ref "/announcements/Deprecating Ubuntu 2
 
 ### Stack update `v2026-12-29` (released 2026-12-30)
 
-- Java upgrades: OpenJDK 8, 11, 17, 21 patch updates (includes fix for [Java4Shell](https://nvd.nist.gov/vuln/detail/CVE-2026-114938))
+- Java upgrades: OpenJDK 8, 11, 17, 21 patch updates (includes fix for [Java4Shell](https://nvd.nist.gov/vuln/detail/CVE-2026-114938) mentioned in below notice)
 - Git upgrade: `2.54.0` -> `2.56.1` (includes fix for [Git recursive clone](https://nvd.nist.gov/vuln/detail/CVE-2026-111760))
-- Update system `ca-certificates` (includes the system trust store fix for the [compromised eMudhra CAs](https://emudhra.we-have-a-problem.com/) and removal of the [remaining emSign CAs](https://ubuntu.com/security/notices/USN-9225-1))
+- Update system `ca-certificates` (includes the system trust store fix for the [compromised eMudhra CAs](https://emudhra.we-have-a-problem.com/) mentioned in below notice and removal of the [remaining emSign CAs](https://ubuntu.com/security/notices/USN-9225-1))
 - Android emulator upgrade: `36.5.11` -> `37.3.10`
 - Android platform-tools upgrade: `37.0.0` -> `37.0.3`
 - Fastlane upgrade: `2.235.0` -> `2.243.0`
