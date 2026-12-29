@@ -14,7 +14,7 @@
           "name": "Disk space",
           "category": "os",
           "version": "",
-          "raw_output": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/vda1       155G   40G  116G  26% /",
+          "raw_output": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/vda1       155G   41G  115G  26% /",
           "executed_command": "df -kH /bitrise/src"
         },
         {
