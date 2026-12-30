@@ -8,34 +8,30 @@ Read the [deprecation announcement]({{% ref "/announcements/Deprecating Ubuntu 2
 
 ## Updates
 
+### Stack update `v2026-12-29` (released 2026-12-30)
+
+This stack is frozen, but we made an exception to fix `apt-get update` and ship security fixes.
+
+- Fix `apt-get update` failing since 2026-12-29 because of the expired signing key of the preinstalled Kubernetes apt repository
+- Update system `ca-certificates` to untrust the [compromised eMudhra intermediate CAs](https://emudhra.we-have-a-problem.com/) and remove the [remaining emSign CAs](https://ubuntu.com/security/notices/USN-9225-1). pip and Node.js bundle their own root certificates and stay affected.
+- Java upgrades: OpenJDK 8, 11, 17, 21 patch updates, addressing the [Java4Shell](https://nvd.nist.gov/vuln/detail/CVE-2026-114938) vulnerability in 17 and 21
+- Git upgrade: `2.54.0` -> `2.56.1` to address the [Git recursive clone](https://nvd.nist.gov/vuln/detail/CVE-2026-111760) vulnerability
+- Android emulator upgrade: `36.5.11` -> `37.3.10`
+- Android platform-tools upgrade: `37.0.0` -> `37.0.3`
+- Fastlane upgrade: `2.235.0` -> `2.243.0`
+- Git LFS upgrade: `3.7.1` -> `3.8.1`
+- Ubuntu package upgrades
+
 ### Notice `v2026-11-25`
 
 {{< hint warning >}}
-This stack is [frozen](https://devcenter.bitrise.io/en/infrastructure/build-stacks/stack-update-policy.html) and doesn't receive updates, so it stays affected by the [Java4Shell](https://nvd.nist.gov/vuln/detail/CVE-2026-114938) vulnerability in OpenJDK 17 and 21 and the [Git recursive clone](https://nvd.nist.gov/vuln/detail/CVE-2026-111760) vulnerability.
-
-To install the fixed packages, run this in the beginning of your builds:
-
-```bash
-apt-get update && apt-get install -y git openjdk-17-jdk openjdk-21-jdk
-```
-
-Migrate to the current stable stack, [Ubuntu Noble 24.04 - Bitrise 2025 Edition](/stack_reports/ubuntu-noble-24.04-bitrise-2025-android/), to receive tool updates and security patches.
+Before `v2026-12-29`, this stack was affected by the [Java4Shell](https://nvd.nist.gov/vuln/detail/CVE-2026-114938) vulnerability in OpenJDK 17 and 21 and the [Git recursive clone](https://nvd.nist.gov/vuln/detail/CVE-2026-111760) vulnerability. The fixed packages are now preinstalled, so you can remove the `apt-get install` workaround from your builds.
 {{< /hint >}}
 
 ### Notice `v2026-10-26`
 
 {{< hint warning >}}
-This stack is [frozen](https://devcenter.bitrise.io/en/infrastructure/build-stacks/stack-update-policy.html) and doesn't receive updates, so the system trust store still trusts the [compromised eMudhra intermediate CAs](https://emudhra.we-have-a-problem.com/).
-
-To install the [fixed package](https://ubuntu.com/security/notices/USN-8944-1) and untrust them, run this in the beginning of your builds:
-
-```bash
-apt-get update && apt-get install -y ca-certificates
-```
-
-Java, pip and Node.js bundle their own root certificates and stay affected.
-
-Migrate to the current stable stack, [Ubuntu Noble 24.04 - Bitrise 2025 Edition](/stack_reports/ubuntu-noble-24.04-bitrise-2025-android/), to receive tool updates and security patches.
+Before `v2026-12-29`, the system trust store trusted the [compromised eMudhra intermediate CAs](https://emudhra.we-have-a-problem.com/). The [fixed package](https://ubuntu.com/security/notices/USN-8944-1) is now preinstalled, so you can remove the `ca-certificates` workaround from your builds. pip and Node.js bundle their own root certificates and stay affected.
 {{< /hint >}}
 
 ### Stack update `v2026-09-23`
