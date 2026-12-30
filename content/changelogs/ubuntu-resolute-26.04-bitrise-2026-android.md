@@ -8,20 +8,11 @@ type: basic_page
 
 ### Stack update `v2026-12-29` (released 2026-12-30)
 
+- Fix `apt-get update` failing since 2026-12-29 because of the expired signing key of the preinstalled Kubernetes apt repository
+- Update system `ca-certificates` to remove the [remaining emSign CAs](https://ubuntu.com/security/notices/USN-9225-1)
 - Fastlane upgrade: `2.242.0` -> `2.243.0`
 - Firebase CLI upgrade: `15.37.0` -> `16.0.1`
 - OpenUPM CLI upgrade: `4.5.3` -> `6.0.0`
-- 1Password CLI upgrade: `2.42.0` -> `2.44.0`
-- AWS CLI upgrade: `2.42.2` -> `2.44.9`
-- Bitrise CLI upgrade: `3.4.1` -> `3.6.0`
-- Docker upgrade: `29.10.0` -> `29.10.2`
-- Docker Compose upgrade: `5.8.0` -> `5.8.1`
-- GitHub CLI upgrade: `2.105.0` -> `2.108.0`
-- Google Cloud CLI upgrade: `594.0.1` -> `596.0.2`
-- Sentry CLI upgrade: `3.8.2` -> `3.8.4`
-- uv upgrade: `0.13.9` -> `0.14.0`
-- yq upgrade: `4.54.3` -> `4.55.1`
-- Update system `ca-certificates` (includes removal of the [remaining emSign CAs](https://ubuntu.com/security/notices/USN-9225-1))
 - Ubuntu package upgrades
 
 ### Stack update `v2026-11-24` (released 2026-11-25)

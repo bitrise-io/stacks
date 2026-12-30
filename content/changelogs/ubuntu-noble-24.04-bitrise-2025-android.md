@@ -8,8 +8,9 @@ type: basic_page
 
 ### Stack update `v2026-12-29` (released 2026-12-30)
 
+- Fix `apt-get update` failing since 2026-12-29 because of the expired signing key of the preinstalled Kubernetes apt repository
+- Update system `ca-certificates` to remove the [remaining emSign CAs](https://ubuntu.com/security/notices/USN-9225-1)
 - Fastlane upgrade: `2.242.0` -> `2.243.0`
-- Update system `ca-certificates` (includes removal of the [remaining emSign CAs](https://ubuntu.com/security/notices/USN-9225-1))
 - Ubuntu package upgrades
 
 ### Stack update `v2026-11-24` (released 2026-11-25)
